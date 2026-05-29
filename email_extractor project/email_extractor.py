@@ -12,11 +12,11 @@ def extract_emails(input_file, output_file):
             for email in set(emails):
                 file.write(email + "\n")
 
-        print("✅ Email extraction completed successfully!")
-        print(f"📁 Extracted emails saved in '{output_file}'")
+        print("Email extraction completed successfully.")
+        print(f"Extracted emails saved in '{output_file}'.")
 
     except FileNotFoundError:
-        print("❌ Input file not found!")
+        print("Input file not found.")
 
 # File names
 input_file = "input.txt"
